@@ -1,44 +1,70 @@
-# Manjunathaswamy B — Portfolio
+# Manjunathaswamy — Portfolio
 
-A responsive personal portfolio built with **React.js + Vite**, mobile-first.
+A modern, responsive personal portfolio website built using React.js and Vite to showcase projects, technical skills, education, and professional experience.
 
-## Tech Stack
-- **React 18** — component architecture
-- **Vite** — fast dev server & build tool
-- **Plain CSS** — co-located per component, CSS custom properties for theming
-- **Google Fonts** — Syne (display), Space Grotesk (body), JetBrains Mono (code)
+## 🚀 Tech Stack
 
-## Folder Structure
-```
+- React.js
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- Vite
+
+## 📂 Project Structure
+
+```text
 portfolio/
-├── index.html              # Vite entry
-├── vite.config.js
+├── public/
+├── src/
+│   ├── components/
+│   ├── data/
+│   ├── styles/
+│   ├── App.jsx
+│   └── main.jsx
+├── index.html
 ├── package.json
-└── src/
-    ├── main.jsx            # ReactDOM root
-    ├── App.jsx             # Layout shell
-    ├── data/
-    │   └── portfolio.js    # All content — edit here
-    ├── styles/
-    │   └── global.css      # Design tokens + resets + utilities
-    └── components/
-        ├── Navbar.jsx / .css
-        ├── Hero.jsx / .css
-        ├── About.jsx / .css
-        ├── Skills.jsx / .css
-        ├── Projects.jsx / .css
-        ├── Experience.jsx / .css
-        ├── Contact.jsx / .css
-        └── Footer.jsx / .css
+├── package-lock.json
+└── vite.config.js
 ```
 
-## Getting Started
+## ✨ Features
+
+- Responsive Design (Mobile, Tablet, Desktop)
+- Modern User Interface
+- Project Showcase Section
+- Skills & Technologies Section
+- Experience Timeline
+- Contact Information Section
+- Reusable React Components
+
+## 🛠️ Installation & Setup
+
 ```bash
+git clone https://github.com/Manjunathaswamy182/portfolio.git
+cd portfolio
 npm install
-npm run dev       # http://localhost:5173
-npm run build     # dist/ folder for deployment
+npm run dev
 ```
 
-## Customisation
-All personal data lives in `src/data/portfolio.js`.
-Edit that one file to update name, links, projects, experience, etc.
+Open:
+
+```text
+http://localhost:5173
+```
+
+## 📦 Build for Production
+
+```bash
+npm run build
+```
+
+## 👨‍💻 Author
+
+**Manjunathaswamy**
+
+- GitHub: https://github.com/Manjunathaswamy182
+- LinkedIn: https://www.linkedin.com/in/manjunathaswamy
+
+## 📄 License
+
+This project is available for learning and personal reference.
